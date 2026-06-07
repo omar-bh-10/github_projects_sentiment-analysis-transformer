@@ -1,0 +1,5 @@
+[
+  "tests/test_metrics.py::test_compute_metrics_with_logits",
+  "tests/test_metrics.py::test_half_correct",
+  "tests/test_metrics.py::test_perfect_predictions"
+]
